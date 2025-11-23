@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cute Calendar</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Quicksand|Poppins">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="calendar-wrapper">
+    <div class="calendar-top">
+      <h1 class="calendar-title">✨ My Calendar</h1>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+    
+    <div id="calendar" class="calendar-container">
+      <div id="calendar_header" class="calendar-header">
+        <button class="nav-btn prev-btn" aria-label="Previous month">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <h1 class="month-year"></h1>
+        <button class="nav-btn next-btn" aria-label="Next month">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+      <div id="calendar_weekdays" class="calendar-weekdays"></div>
+      <div id="calendar_content" class="calendar-content"></div>
+    </div>
+
+    <div class="calendar-footer">
+      <p class="footer-text">Today: <span id="todayDisplay"></span></p>
+      <div class="decorative-dots">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

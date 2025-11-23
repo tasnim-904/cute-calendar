@@ -1,0 +1,52 @@
+/* Event popup styling */
+.event-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: var(--bg-secondary);
+    border-radius: 20px;
+    padding: 20px;
+    width: 280px;
+    max-width: 90%;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    z-index: 100;
+    transition: transform 0.3s ease;
+  }
+  
+  .event-popup.show {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  
+  .event-popup h2 { font-size: 20px; margin-bottom: 10px; color: var(--text-primary); }
+  .event-popup p { font-size: 14px; margin-bottom: 8px; color: var(--text-secondary); }
+  .event-popup textarea {
+    width: 100%; height: 70px; border-radius: 12px; border: 1px solid var(--border-color);
+    padding: 8px; font-family: "Quicksand", sans-serif; resize: none;
+    margin-bottom: 10px; color: var(--text-primary); background: var(--bg-tertiary);
+  }
+  .event-popup textarea:focus { outline:none; border-color: var(--header-color); }
+  
+  .event-popup select {
+    width: 100%; margin-bottom: 10px; padding: 6px; border-radius: 10px; border: 1px solid var(--border-color);
+  }
+  
+  .popup-buttons { display: flex; gap: 6px; justify-content: space-between; }
+  .popup-buttons button { flex: 1; padding: 8px 0; border-radius: 12px; border:none; cursor:pointer; font-weight:600; transition: all 0.2s ease; }
+  #saveEvent { background: var(--accent-green); color:#fff; }
+  #deleteEvent { background: var(--accent-pink); color:#fff; }
+  #closePopup { background: var(--accent-yellow); }
+  .popup-buttons button:hover { transform: scale(1.05); }
+  
+  /* Color-coded event dots */
+  .calendar-content div.has-event.birthday::after { background: var(--accent-pink); }
+  .calendar-content div.has-event.task::after { background: var(--accent-blue); }
+  .calendar-content div.has-event.reminder::after { background: var(--accent-yellow); }
+  
+  .calendar-content div.has-event::after {
+    content: "";
+    position: absolute;
+    bottom: 4px; right: 4px;
+    width: 8px; height: 8px; border-radius:50%;
+  }
+  
